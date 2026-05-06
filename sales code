@@ -1,0 +1,38 @@
+// data.ts
+export interface DashboardData {
+  kpis: {
+    totalRevenue: number;
+    totalOrders: number;
+    avgOrderValue: number;
+  };
+  revenueTrend: { date: string; sales: number }[];
+  topProducts: { name: string; value: number }[];
+}
+
+export const dashboardData: DashboardData = {
+  kpis: {
+    totalRevenue: 10032628.85,
+    totalOrders: 307,
+    avgOrderValue: 32679.57,
+  },
+  revenueTrend: [
+    { date: '2003-01', sales: 129753 },
+    { date: '2003-04', sales: 201609 },
+    { date: '2003-07', sales: 187731 },
+    { date: '2003-10', sales: 568290 },
+    { date: '2003-11', sales: 1029837 },
+    { date: '2004-01', sales: 316577 },
+    { date: '2004-04', sales: 205533 },
+    { date: '2004-08', sales: 461219 },
+    { date: '2004-11', sales: 1089048 },
+    { date: '2005-02', sales: 339543 },
+    { date: '2005-05', sales: 457861 },
+  ],
+  topProducts: [
+    { name: 'Classic Cars', value: 3919615 },
+    { name: 'Vintage Cars', value: 1903150 },
+    { name: 'Motorcycles', value: 1166388 },
+    { name: 'Trucks and Buses', value: 1127789 },
+    { name: 'Planes', value: 975003 },
+  ]
+};
